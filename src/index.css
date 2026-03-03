@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+  }
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #4A90E2 0%, #FF9500 100%);
+}
+
+.glass-card {
+  @apply bg-white/95 backdrop-blur-md border border-white/20 shadow-sm rounded-2xl;
+}
+
+.prose h1, .prose h2, .prose h3 { @apply font-bold mt-4 mb-2; }
+.prose ul { @apply list-disc pl-6; }
+.prose table { @apply w-full border-collapse border border-slate-300 my-4; }
+.prose th, .prose td { @apply border border-slate-300 p-2 text-left; }
+.prose th { @apply bg-slate-100 font-bold; }
+.prose tr:nth-child(even) { @apply bg-slate-50; }
+
